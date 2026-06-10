@@ -1,0 +1,31 @@
+{
+  "name": "talkinweb",
+  "version": "0.1.0",
+  "description": "A tiny URL-based chat service with text, image messages, read receipts, and expiring room history.",
+  "main": "server.js",
+  "license": "MIT",
+  "author": "gogodjzhu <delzhu@outlook.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gogodjzhu/talkinweb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gogodjzhu/talkinweb/issues"
+  },
+  "homepage": "https://github.com/gogodjzhu/talkinweb#readme",
+  "keywords": [
+    "chat",
+    "web-chat",
+    "sse",
+    "zero-dependency",
+    "nodejs"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
